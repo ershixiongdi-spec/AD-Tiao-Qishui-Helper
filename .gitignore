@@ -1,0 +1,6 @@
+logs/
+backup/
+*.user
+*.pdb
+obj/
+bin/
